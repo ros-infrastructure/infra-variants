@@ -1,9 +1,9 @@
 Name: ros-build-essential
 Version: 1.0.3
 Summary: Packages expected when building any ROS package
-Release: 1%{?dist}%{?release_suffix}
+Release: 2%{?dist}%{?release_suffix}
 BuildArch: noarch
-License: ASL 2.0
+License: Apache-2.0
 URL: https://github.com/ros-infrastructure/infra-variants
 Source0: README.md
 Source1: copyright
@@ -50,6 +50,8 @@ cp -a %{SOURCE0} %{SOURCE1} .
 
 %build
 
+%check
+
 %install
 
 %files
@@ -57,6 +59,9 @@ cp -a %{SOURCE0} %{SOURCE1} .
 %license copyright
 
 %changelog
+* Tue Dec 01 2026 Sandro Bonazzola <sbonazzo@redhat.com> - 1.0.3-2
+- Use SPDX license, add missing check section
+
 * Thu Sep 10 2026 Scott K Logan - 1.0.3-1
 - Switch from redhat-release to system-release in ros-build-essential
 
